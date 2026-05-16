@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**ManasaKotana/ManasaKotana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Manasa Kotana 👋
 
-Here are some ideas to get you started:
+Aspiring Software Engineer passionate about Web Development, Java, Salesforce, AI Workflows, and Technical Content Creation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+* Java
+* HTML/CSS/JavaScript
+* Front-End Development
+* Salesforce
+* Git & GitHub
+* Technical Writing
+
+## Certifications
+
+* Salesforce Trailhead Ranger
+* Python Essentials
+* Front-End Development
+* Generative AI Program
+
+## Current Focus
+
+* Software Development
+* AI Automation
+* Salesforce Workflows
+* Responsive Web Applications
